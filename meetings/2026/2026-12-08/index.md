@@ -86,8 +86,8 @@ redirect_from:
 
 
 
-* [Deck](https://github.com/lf-energy/tac/blob/main/meetings/2026/2026-11-10/LF%20Energy%20-%20TAC%20Meeting%20-%202026-11-10.pdf)
-* [CDS WG1, WG3 Annual Review](https://github.com/lf-energy/tac/blob/main/meetings/2026/2026-11-10/GEISA-AnnualReview-Nov%202026.pdf)
+* [Deck](https://github.com/lf-energy/tac/blob/main/meetings/2026/2026-12-08/LF%20Energy%20-%20TAC%20Meeting%20-%202026-12-08.pdf)
+* [CDS WG1, WG3 Annual Review](https://github.com/lf-energy/tac/blob/main/meetings/2026/2026-12-08/LF%20Energy%20TAC%20-%202026%20CDS%20Annual%20Review.pdf)
 * [Recording](https://zoom.us/rec/share/faLMJfOf700NP5rrLD9_eTe95qY8M89LUymStUcLSLBdeh7TWWd3sLmQjjVqaXx9.9yl7cja2wnlyHou0)
 
 
