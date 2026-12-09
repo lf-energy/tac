@@ -84,7 +84,8 @@ Sandbox Stage projects will present an [annual review] to either the TAC or the 
 
 It’s expected that projects in the Sandbox Stage move to the Incubation Stage within one year. In the case of a Sandbox Stage project that is not renewed with {{ site.foundation_name }}, the trademark and any other assets will be returned to the project maintainers or an organization they designate.
 
-{: .note } Sandbox Stage projects should have completed all the [project onboarding requirements] within six months of the TAC approval. If a project is unable to complete the requirements in that timeframe, the TAC may request that the project reapply when they can focus on completing the requirements.
+{: .note }
+> Sandbox Stage projects should have completed all the [project onboarding requirements] within six months of the TAC approval. If a project is unable to complete the requirements in that timeframe, the TAC may request that the project reapply when they can focus on completing the requirements.
 
 ## Incubation Stage
 
