@@ -80,6 +80,9 @@ TSC charters do not dictate the specific terms or election processes for any of 
 
 TSC meetings allow the project community to share updates and discuss issues and plans. All TSC meetings are considered open to the public unless there is a sensitive issue to discuss ( in the case of private meetings, Linux Foundation staff should be present at such meetings ).
 
+{: .note }
+> All project meetings MUST present the Antitrust Policy notice at the beginning of the meeting. This can either be in the slidedeck itself ( see the [Presentation Template](https://artwork.lfenergy.org/other/lf-energy/#presentation-template) ) or in the text of the meeting agenda document ( [example](https://tac.lfenergy.org/meetings/template) ).
+
 It's recommended to schedule meetings on a regular cadence ( for example, every other week at 2:00 pm US Pacific Time ). Many project communities alternate TSC meeting times if project members are globally dispersed ( for example, one time that is US Eastern/Europe friendly and another that is US Pacific/Asia/Australia friendly ).
 
 ### Scheduling logistics
