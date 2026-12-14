@@ -18,7 +18,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Setup Ruby
-        uses: ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f # v1.180.1
+        uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.180.1
         with:
           bundler-cache: true
 
@@ -48,7 +48,7 @@ jobs:
           ' > htmlproofer.log 2>&1
       - name: Create GitHub Issue on failure
         if: steps.htmlproofer.outcome == 'failure'
-        uses: peter-evans/create-issue-from-file@fca9117c27cdc29c6c4db3b86c48e4115a786710 # v6.0.0
+        uses: peter-evans/create-issue-from-file@317443de07254248210a7c9e4ecd6633ed4822fa # v6.1.0
         with:
           title: "🚨 Weekly Link Check Report: Broken Links Detected"
           content-filepath: ./htmlproofer.log
