@@ -40,7 +40,9 @@ wiki_url: "https://wiki.lfenergy.org"
 lfx_insights_url: "https://insights.linuxfoundation.org/collection/details/lfenergy"
 tac_mailing_list_url: "https://lists.lfenergy.org/g/tac"
 tac_mailing_list_email: tac@lists.aswf.io
+tac_private_mailing_list_url: https://lists.lfenergy.org/g/tac-private
 tac_private_mailing_list_email: tac-private@lists.lfenergy.org
+leads_mailing_list_url: https://lists.lfenergy.org/g/technical-project-leads
 leads_mailing_list_email: technical-project-leads@lists.lfenergy.org
 website_url: "https://lfenergy.org"
 blog_url: "https://lfenergy.org/blog"
@@ -52,6 +54,7 @@ mission_statement_url: https://lfenergy.org/about/why-lf-energy/
 tac_agenda_url: https://github.com/orgs/lf-energy/projects/2
 artwork_url: 'https://artwork.lfenergy.org'
 election_guidelines_url: 'https://github.com/lf-energy/foundation/blob/main/elections.md'
+presentation_template_url: https://artwork.lfenergy.org/other/lf-energy/lf-energy-template.pptx
 
 # Foundation Settings
 foundation_name: 'LF Energy'
